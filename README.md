@@ -22,10 +22,9 @@
 
 ### 📌 Executive Summary
 
-- 🎓 **B.Tech in Computer Science & Engineering** at Dronacharya College of Engineering (2024 – 2028) | **CGPA: 8.3 / 10**
 - 💼 **Former Software Engineering / Data Science & AI Intern** at **IIT Jammu (I3C & Techible)**
 - 💡 Focused on architecting **production-ready ML pipelines**, **data-driven web platforms**, and **explainable AI systems**.
-- 🏆 Ranked in the **Top 1,500 Globally** in the **Google Big Code Challenge**; solved **300+ algorithmic challenges** across LeetCode & CodeChef.
+- 🏆 Ranked in the **Top 1,500 Globally** in the **Google Big Code Challenge**; solved **400+ algorithmic challenges** across LeetCode & CodeChef.
 - 🤖 Certified across **7 Anthropic Academy tracks** (Agent Skills, Subagents, Claude Code Architecture).
 
 ---
@@ -126,19 +125,3 @@
 
 ---
 
-### 📊 GitHub Activity & Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=madhur12031203&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Madhur's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhur12031203&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhur12031203&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed with care by <a href="https://github.com/madhur12031203">Madhur Gupta</a> • Let's build something extraordinary together!</sub>
-</div>
