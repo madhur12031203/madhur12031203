@@ -1,41 +1,134 @@
-# Madhur Gupta
+<div align="center">
 
-I build full-stack apps and machine learning tools. I’m especially interested in how people check a model’s work, whether that means opening the exact page behind an answer or seeing why a transaction was flagged.
+# 👋 Hi, I'm Madhur Gupta
 
-I study computer science at Dronacharya College of Engineering and previously interned at IIT Jammu through I3C & Techible.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer;Data+Science+%26+Machine+Learning+Enthusiast;Building+Scalable+Full-Stack+%26+AI+Products;B.Tech+CSE+%40+Dronacharya+College+of+Engineering)](https://git.io/typing-svg)
 
-[Portfolio](https://portfolio-henna-iota-18.vercel.app/) · [Email](mailto:madhur12031203@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:madhur12031203@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/madhur12031203" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-## Featured project · [SaveSense](https://github.com/madhur12031203/SaveSense)
+</div>
+...
+---
 
-> **“What time does the workshop start?”**
->
-> 2:30 PM · Design Lab handbook, page 2
+### 📌 Executive Summary
 
-I built SaveSense for the moment you remember saving something but can’t remember where. Ask a question across your links, screenshots, notes and PDFs, then open the cited passage to check the answer.
+- 💼 **Former Software Engineering / Data Science & AI Intern** at **IIT Jammu (I3C & Techible)**
+- 💡 Focused on architecting **production-ready ML pipelines**, **data-driven web platforms**, and **explainable AI systems**.
+- 🏆 Ranked in the **Top 1,500 Globally** in the **Google Big Code Challenge**; solved **400+ algorithmic challenges** across LeetCode & CodeChef.
+- 🤖 Certified across **7 Anthropic Academy tracks** (Agent Skills, Subagents, Claude Code Architecture).
 
-[![SaveSense answering a workshop question with a citation to page 2 of the handbook](https://raw.githubusercontent.com/madhur12031203/SaveSense/main/docs/images/ask-citations.png)](https://github.com/madhur12031203/SaveSense)
+---
 
-The desktop version runs locally. OCR reads scanned pages, MiniLM finds relevant passages, and TinyRoBERTa picks out the answer. If SaveSense spots a deadline, you can review the quote and edit the reminder before scheduling it.
+### 🛠️ Technical Arsenal
 
-[Explore the code](https://github.com/madhur12031203/SaveSense) · [See how search works](https://github.com/madhur12031203/SaveSense#how-it-works) · [Preview a reminder](https://github.com/madhur12031203/SaveSense/blob/main/docs/images/reminder-approval.png)
+<table>
+  <tr>
+    <td width="20%"><strong>Core Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data Science & ML</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/SHAP-Explainable_AI-222222?style=flat-square" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Full-Stack & Web</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps & Tooling</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
+      <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-## More projects
+---
 
-| Project | What I built |
-| --- | --- |
-| [Healthcare Triage](https://github.com/madhur12031203/HealthcareTriageSystem) | Combined clinical notes and vital signs to classify patient risk. The combined model scored **0.931 macro F1**, up from 0.909 with notes alone. |
-| [Credit Card Fraud Detection](https://github.com/madhur12031203/CreditCardFraudDetection) | Tuned fraud alerts around how many transactions a team can review and built a Streamlit app for scoring individual transactions or CSV files. |
-| [Campus Ride](https://github.com/madhur12031203/Campus-Ride---Algorand-Escrow-Ridesharing) | Paired real-time ride matching in Supabase with an Algorand TestNet escrow contract that releases payment after trip confirmation. |
-| [Buyoh](https://github.com/madhur12031203/buyoh-Ai) | Built a React and TypeScript shopping interface where customers can ask for outfit ideas and reach a human support agent. |
+### 🔥 Featured Engineering Projects
 
-<details>
-<summary><strong>Tools, competitions and coursework</strong></summary>
+#### 🔖 [SaveSense](https://github.com/madhur12031203/SaveSense) — Local AI Research Assistant
+> **Search saved links, notes, screenshots and PDFs and get answers with citations.**
+- **How it works**: OCR extracts text from images and scanned PDFs. MiniLM finds relevant passages and TinyRoBERTa selects an answer with a link to its source.
+- **Tech Stack**: `Python`, `SQLite`, `Windows OCR`, `MiniLM`, `ONNX`, `TinyRoBERTa`
+- **Features**: Chrome extension, semantic search, page-level PDF citations and reminders you can review before scheduling.
 
-- **Machine learning** · Python, pandas, NumPy, scikit-learn, SHAP, Streamlit
-- **Web applications** · TypeScript, React, Next.js, Node.js, SQL, Supabase
-- **Competitive programming** · Top 1,500 worldwide in the Google Big Code Challenge
-- **NPTEL** · Elite + Silver in both The Joy of Computing Using Python and Programming in Java
-- **Anthropic Academy** · Seven certifications covering AI fluency, agent skills and Claude Code
 
-</details>
+#### 🩺 Healthcare Diagnostics & Triage Decision Support System
+> **Multimodal patient risk classification fusing unstructured clinical notes with structured vitals.**
+- **Impact & Metrics**: Fused model achieved **Macro F1 of 0.931** (beating text-only `0.909` and vitals-only `0.642` baselines) and lifted Critical-tier recall to **93.3%**.
+- **Tech Stack**: `Python`, `Scikit-learn`, `TF-IDF`, `SMOTE`, `SHAP`, `Streamlit`
+- **Features**: Implemented SMOTE rebalancing, feature importance analysis via SHAP, and an interactive Streamlit triage dashboard for clinical simulation.
+
+
+#### 💳 Imbalanced Financial Anomaly & Fraud Detection Engine
+> **End-to-end fraud detection pipeline optimized for extreme class imbalance (0.17% fraud rate).**
+- **Impact & Metrics**: Evaluated Logistic Regression, SMOTE-regularized models, and Isolation Forests under strict review-capacity constraints.
+- **Tech Stack**: `Python`, `Scikit-learn`, `Isolation Forest`, `Precision-Recall Tuning`, `Streamlit`
+- **Features**: Threshold calibration against operational review capacity; interactive single & batch CSV scoring interface.
+
+
+#### 🚗 Campus Ride — Decentralized Escrow Ride-Sharing App
+> **Full-stack smart-contract backed ride-sharing system on Algorand Testnet.**
+- **Architecture**: Integrated Supabase Realtime for instant ride matching and live status streaming with wallet-based authentication.
+- **Tech Stack**: `React`, `Next.js`, `Supabase Realtime`, `Algorand SDK`, `AlgoKit`, `Pera Wallet`
+- **Features**: Automated escrow smart contracts locking rider funds on pickup acceptance and releasing upon trip validation.
+
+
+#### 👗 Buyoh — Conversational AI Fashion Platform
+> **E-commerce platform with automated conversational stylists and human-in-the-loop support.**
+- **Tech Stack**: `React`, `TypeScript`, `Tailwind CSS`, `Conversational AI`, `Node.js`
+- **Features**: Modular component architecture reducing UI iteration cycle by 35%; dynamic outfit recommendation workflow.
+
+---
+
+### 🏆 Honors, Awards & Credentials
+
+- 🌐 **Google Big Code Challenge**: Ranked in the **Top 1,500 Globally** out of tens of thousands of participants.
+- 🧩 **Competitive Programming**: **300+ algorithmic problems solved** across LeetCode & CodeChef.
+- 🤖 **Anthropic Academy Specialist**: Earned **7 professional certifications** across AI Fluency, Claude Platform Architecture, Agent Skills, Subagents, and Claude Code.
+- 🎖️ **NPTEL Honors (IITs / MoE)**: 
+  - *The Joy of Computing Using Python* — **Elite + Silver**
+  - *Programming in Java* — **Elite + Silver**
+  - *Data Structures Using C Programming* — **Certified**
+- 💼 **Deloitte**: Completed the **Data Analytics Job Simulation** on Forage.
+
+---
+
